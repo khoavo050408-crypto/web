@@ -1,0 +1,9 @@
+{
+  "name": "nhip-song",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Theo dõi giấc ngủ, ăn uống, thực đơn và thu chi. Trang tĩnh, không cần build.",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
